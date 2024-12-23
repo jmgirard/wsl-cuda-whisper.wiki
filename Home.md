@@ -1,4 +1,4 @@
-Welcome to the wsl-cuda-whisper wiki!
+# Compilation Instructions
 
 ```powershell
 # Build and push to dockerhub.io
